@@ -1,5 +1,5 @@
 [tools]
-ruby = "3.4.7"
+ruby = "latest"
 
 [tasks.setup]
 description = "Install the site dependencies"

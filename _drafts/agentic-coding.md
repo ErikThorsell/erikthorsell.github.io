@@ -132,9 +132,9 @@ What takes you to level three is better gates. Once you trust them, it shouldn't
 senior developer, an intern, or an agent. If someone has decided that we want the change, and it passes the gates, it
 should be production ready.
 
-> There's nothing new under the sun here! Since the introduction of pipelines and continuous integration, we have had
-> the opportunity to _build quality into the process_ using gates. The agentic coding tools have emphasised the problem
-> that's been there all along.
+> There's nothing new under the sun here[^ai-review]! Since the introduction of pipelines and continuous
+> integration, we have had the opportunity to _build quality into the process_ using gates. The agentic coding tools
+> have emphasised the problem that's been there all along.
 
 ## Three questions for tomorrow morning
 
@@ -157,9 +157,12 @@ know!](mailto:erik@requestforcoffee.dev)
 
 <!-- META -->
 
-[^traffic]: More people should work from home and when they cannot: bike. That's the solution. Bike everywhere.
+[^traffic]: More people should work from home and when they cannot: bike. That's the solution. Commute by bike
+             and only use motor driven vehicles out of necessity, not convenience.
+
 [^codeneck]: I'm sure you can come up with situations where coding _was_ actually a real bottleneck and
               implementation took weeks; but I strongly believe that such cases are rare and far between.
+
 [^ai-review]: Maybe your demand on quality is so high, and your reviewers are so superior to agentic
                counterparts, that this is the only feasible way of doing review. I don't know. I just know that in most
                organisations I have seen, reviewing was a bottleneck _before_ Copilot, ChatGPT and Claude, and it's even
