@@ -1,6 +1,7 @@
 ---
 title: "Backups that survive ransomware"
 classes: wide
+date: 2026-12-23 12:00:00 +0100
 ---
 
 _This post is part of a series on [securing Kubernetes when IT is one person]({% post_url
