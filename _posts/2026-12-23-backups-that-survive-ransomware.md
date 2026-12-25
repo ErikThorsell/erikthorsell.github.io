@@ -1,6 +1,7 @@
 ---
-title: "Backups that survive ransomware"
+title: "Kubernetes backups that survive ransomware"
 classes: wide
+series: one-person-kubernetes
 date: 2026-12-23 12:00:00 +0100
 ---
 

@@ -1,6 +1,7 @@
 ---
-title: "Assume they got in"
+title: "Assume they got in: limiting the blast radius in Kubernetes"
 classes: wide
+series: one-person-kubernetes
 ---
 
 _This post is part of a series on [securing Kubernetes when IT is one person]({% post_url

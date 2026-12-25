@@ -1,6 +1,7 @@
 ---
 title: "The way around your cluster"
 classes: wide
+series: one-person-kubernetes
 ---
 
 ## 10. Your SaaS accounts are your perimeter

@@ -1,6 +1,7 @@
 ---
-title: "Exposing a cluster to the Internet"
+title: "Exposing a Kubernetes cluster to the Internet"
 classes: wide
+series: one-person-kubernetes
 ---
 
 _This post is part of a series on [securing Kubernetes when IT is one person]({% post_url

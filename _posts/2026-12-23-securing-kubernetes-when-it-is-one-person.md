@@ -1,6 +1,7 @@
 ---
 title: "Securing Kubernetes when IT is one person"
 classes: wide
+series: one-person-kubernetes
 ---
 
 There is no SOC. No one runs a SIEM. There is no dedicated storage team and you cannot afford fancy off-the-shelf
@@ -49,8 +50,13 @@ separate posts, but if you want the TL;DR it's this:
 > keep your deployments updated, lock down in-cluster communication as much as possible, and make sure you notice when
 > something is off.
 
-## First up: Backups
+## The posts in this series
 
-The first post is already up: [Backups that survive ransomware]({% post_url 2026-12-23-backups-that-survive-ransomware
-%}), about how to do simple, yet very effective, backups from a Kubernetes cluster.
+I'll add more posts as I write them:
 
+{% assign series_posts = site.posts | where: "series", page.series | reverse -%}
+{% for post in series_posts -%}
+{% unless post.url == page.url -%}
+1. [{{ post.title }}]({{ post.url }})
+{% endunless -%}
+{% endfor %}

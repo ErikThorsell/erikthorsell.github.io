@@ -1,6 +1,7 @@
 ---
 title: "Who can do what in your cluster"
 classes: wide
+series: one-person-kubernetes
 ---
 
 <!-- Left over from assume-they-got-in.md -->
